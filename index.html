@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+  <meta name="theme-color" content="#06161d" />
+  <meta name="robots" content="noindex" />
+  <title>В кадре только Hyundai</title>
+  <script type="module" crossorigin src="./x/DXDOlKY-.js"></script>
+  <link rel="modulepreload" crossorigin href="./x/CU30us0W.js">
+  <link rel="stylesheet" crossorigin href="./x/W0ivFAqd.css">
+</head>
+<body>
+  <div id="app">
+    <video id="v" playsinline muted autoplay></video>
+    <input id="file" class="vh" type="file" accept="image/*" capture="user" />
+
+    <section id="s-load" class="screen center">
+      <img class="logo" src="./a/logo.png" alt="Hyundai" />
+      <div class="bar"><i id="load-bar"></i></div>
+      <p id="load-txt">Загружаем маску…</p>
+      <p class="small">Разрешите доступ к камере, когда браузер спросит</p>
+      <label for="file" class="link">Сделать фото</label>
+    </section>
+
+    <section id="s-cam" class="screen hidden">
+      <div class="stage"><canvas id="c"></canvas><div id="hint" class="hint hidden">Покажите лицо в кадре</div><div id="ml-chip" class="chip hidden">Загружаем маску…</div></div>
+      <div class="controls">
+        <button id="btn-shot" class="shutter" aria-label="Сделать фото" disabled><span></span></button>
+      </div>
+      <p class="privacy">Фото обрабатывается только на вашем телефоне и никуда не отправляется</p>
+    </section>
+
+    <section id="s-prev" class="screen hidden">
+      <div class="stage"><img id="shot" alt="Ваше фото" /></div>
+      <p class="small hold">Если кнопки не сработали, нажмите и удерживайте фото</p>
+      <div class="row">
+        <button id="btn-save" class="btn primary">Сохранить</button>
+        <button id="btn-share" class="btn">Поделиться</button>
+      </div>
+      <button id="btn-retake" class="btn ghost">Переснять</button>
+    </section>
+
+    <section id="s-err" class="screen center hidden">
+      <img class="logo" src="./a/logo.png" alt="Hyundai" />
+      <h2 id="err-title">Камера недоступна</h2>
+      <p id="err-text"></p>
+      <button id="btn-copy" class="btn hidden">Скопировать ссылку</button>
+      <button id="btn-retry" class="btn hidden">Попробовать снова</button>
+      <label for="file" class="btn primary">Сделать фото</label>
+      <p class="small" id="err-small"></p>
+    </section>
+
+    <section id="s-desk" class="screen center hidden">
+      <img class="logo" src="./a/logo.png" alt="Hyundai" />
+      <h2>Откройте маску на телефоне</h2>
+      <div id="qr" class="qr"></div>
+      <p>Наведите камеру телефона на код</p>
+      <p class="small" id="desk-url"></p>
+    </section>
+
+    <div id="busy" class="busy hidden"><div class="spin"></div><p>Готовим фото…</p></div>
+    <div id="toast" class="toast hidden"></div>
+  </div>
+</body>
+</html>
